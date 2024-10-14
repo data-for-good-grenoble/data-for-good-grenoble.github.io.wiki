@@ -6,4 +6,5 @@
 |[Meetup Human Talks](https://humantalks.com/cities/grenoble)||tous les mois|
 |[Midis by Giant](https://www.giant-grenoble.org/midis-by-giant/)||tous les mois à MINATEC|
 |[Comprendre et Agir](https://team.inria.fr/steep/fr/comprendre-et-agir/) (STEEP)||tous les 2-3 mois à l'Inria Montbonnot|
+|[AlpOSS](https://alposs.fr/)|L’événement Isérois de l’écosystème Open Source​|chaque année, première édition en 2024|
 |||
