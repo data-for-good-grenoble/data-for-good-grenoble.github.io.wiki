@@ -36,6 +36,34 @@
 |Github|Code (site vitrine, Code de certains meetups)|https://github.com/data-for-good-grenoble|
 |Hugging Face||https://huggingface.co/Data-for-good-Grenoble|
 
+## Types d'événements
+
+### Meetup
+
+Pprésentation (puis atelier) sur un sujet donné.
+
+### Table ronde & co
+
+A la différence d'un meetup, les participants sont acteurs.
+
+### Jeux sérieux
+
+Exemples : "La Bataille de l'IA", "La Fresque du Numérique"
+
+### Projection
+
+- lancement de saison Data for Good national
+- demo day de saison Data for Good
+
+### Rando, Apéro...
+
+- pour accueillir les nouvelles & nouveaux !
+- pour organiser de futurs événements
+
+### Autre ?
+
+Des idées ? :)
+
 ## Comment... ?
 
 ### Lancer un événement
