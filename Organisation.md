@@ -28,6 +28,7 @@
 |---|---|---|
 |Slack|Data for Good national + #antenne_grenoble|https://dataforgood.fr/join|
 |Whatsapp|Orga interne||
+|Framalistes|||
 
 ### Tech
 
