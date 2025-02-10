@@ -1,10 +1,15 @@
-## Pôles (TBD)
+## Pôles
 
-- organiser un événement
-- communication
-- accueil des nouveaux (onboarding)
-- coordonner un projet pour la saison nationale
-- coordonner un projet local
+|Nom|Description|Qui|
+|---|---|---|
+|recrutement||Elise|
+|organiser un événement|||
+|communication|||
+|accueil des nouveaux (onboarding)|||
+|coordonner un projet pour la saison nationale|||
+|coordonner un projet local|||
+|saison 13||Matthis, Guillaume|
+|outils|||
 
 ## Outils
 
